@@ -18,7 +18,6 @@ Cons: can be difficult to quickly assess the final result.
 
 Both approaches are used in software development, project management, and product innovation to ensure flexibility and continuous improvement of quality.
 
-Pictures:
 ![Iteratiivne](https://opiobjektid.tptlive.ee/B1/iteratiivne.JPG)
 ![Inkrementaalne](https://rillo.ee/wp-content/uploads/2021/04/Visual-Paradigm-com-incremental-model.png)
 
@@ -27,5 +26,5 @@ The Waterfall development model is a linear and sequential development process w
 Pros: clear structure, easy to manage and track.
 
 Cons: limited flexibility, difficulties in making changes in later stages.
- picture:
+
 ![Waterfall](https://rillo.ee/wp-content/uploads/2021/04/Visual-Paradigm-com-waterfall-model.png)
