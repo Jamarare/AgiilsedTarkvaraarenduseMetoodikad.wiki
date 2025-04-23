@@ -1,4 +1,4 @@
-## Iterative and Incremental approach
+### Iterative and Incremental approach
 
 Iterative approach means development in cycles, where each cycle improves and refines the previous version. Each time, the product is evaluated and enhanced.
 
