@@ -21,6 +21,9 @@ Both approaches are used in software development, project management, and produc
 ![Iteratiivne](https://opiobjektid.tptlive.ee/B1/iteratiivne.JPG)
 ![Inkrementaalne](https://rillo.ee/wp-content/uploads/2021/04/Visual-Paradigm-com-incremental-model.png)
 
+
+### Waterfall development model
+
 The Waterfall development model is a linear and sequential development process where each phase (such as requirements gathering, design, development, testing, deployment, and maintenance) occurs in a fixed order. Each phase must be completed before the next one begins. This model is well-suited for projects where the requirements are clear and unlikely to change.
 
 **Pros**: clear structure, easy to manage and track.
@@ -29,6 +32,9 @@ The Waterfall development model is a linear and sequential development process w
 
 ![Waterfall](https://rillo.ee/wp-content/uploads/2021/04/Visual-Paradigm-com-waterfall-model.png)
 
+
+### Agile development model
+
 The Agile development model is an iterative and flexible approach where the product is developed in small, incremental cycles called sprints. Each sprint involves planning, development, testing, and review, allowing for regular feedback and adjustments. Agile emphasizes collaboration, customer involvement, and the ability to adapt to changing requirements throughout the project.
 
 **Pros:** flexibility, continuous feedback, faster delivery.
@@ -36,6 +42,9 @@ The Agile development model is an iterative and flexible approach where the prod
 **Cons:** can be difficult to predict timelines, requires close collaboration and communication.
 
 ![Agile](https://www.krasamo.com/wp-content/uploads/agile-01-scaled.jpeg)
+
+
+### SCRUM
 
 Scrum is an agile framework for managing and completing complex projects. It divides work into fixed-length iterations called sprints. Teams work in cross-functional roles to deliver small increments of a project, and they meet regularly to review progress and adjust plans.
 
@@ -51,6 +60,8 @@ Teams unfamiliar with Scrum may struggle with the structure, ceremonies, and rol
 
 ![Scrum](https://www.pm-partners.com.au/wp-content/uploads/2021/06/blog-scrum-process-opt.jpg)
 
+
+### KANBAN
 
 Kanban is a visual project management method that helps teams improve workflow efficiency by managing work in progress. It uses boards with columns to represent different stages of a project (To Do, In Progress, Done). Work items are represented by cards, and they move across the board as they progress.
 
