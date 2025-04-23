@@ -86,3 +86,16 @@ The Definition of Done (DoD) is a shared understanding within a team of what it 
 2. It typically includes requirements for code reviews, testing (unit, integration, or user acceptance testing), documentation, and deployment readiness.
 
 ![DoD](https://cdn-images-1.medium.com/max/1000/1*INeYhTOHS6lk_7HLN0aJdw.png)
+
+
+**Extreme programming**
+
+Extreme Programming (XP) is an Agile software development methodology that emphasizes technical excellence, collaboration, and continuous improvement. It focuses on delivering high-quality software through practices that support frequent releases, customer involvement, and a high level of communication within development teams.
+
+**Pros:**
+1. With practices like TDD, continuous integration, and refactoring, XP ensures that the code remains clean, well-tested, and maintainable.
+2. XP promotes regular feedback loops with customers and stakeholders, allowing for quick adjustments to the product and requirements.
+
+**Cons:**
+1. XP requires a high level of commitment from all team members, especially for practices like pair programming, which can be demanding for some developers.
+2. New teams may struggle with XP’s practices, especially TDD and continuous integration, which require strong discipline and familiarity with the tools.
