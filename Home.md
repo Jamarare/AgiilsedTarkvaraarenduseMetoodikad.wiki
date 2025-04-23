@@ -88,7 +88,7 @@ The Definition of Done (DoD) is a shared understanding within a team of what it 
 ![DoD](https://cdn-images-1.medium.com/max/1000/1*INeYhTOHS6lk_7HLN0aJdw.png)
 
 
-**Extreme programming**
+### Extreme programming
 
 Extreme Programming (XP) is an Agile software development methodology that emphasizes technical excellence, collaboration, and continuous improvement. It focuses on delivering high-quality software through practices that support frequent releases, customer involvement, and a high level of communication within development teams.
 
@@ -99,3 +99,5 @@ Extreme Programming (XP) is an Agile software development methodology that empha
 **Cons:**
 1. XP requires a high level of commitment from all team members, especially for practices like pair programming, which can be demanding for some developers.
 2. New teams may struggle with XP’s practices, especially TDD and continuous integration, which require strong discipline and familiarity with the tools.
+
+![XP](https://media.geeksforgeeks.org/wp-content/uploads/20240528175724/Life-Cycle-of-Extreme-Programming-(XP).webp)
