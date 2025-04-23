@@ -32,6 +32,7 @@ The Agile development model is an iterative and flexible approach where the prod
 **Pros:** flexibility, continuous feedback, faster delivery.
 
 **Cons:** can be difficult to predict timelines, requires close collaboration and communication.
+
 ![Agile](https://www.krasamo.com/wp-content/uploads/agile-01-scaled.jpeg)
 
 Scrum is an agile framework for managing and completing complex projects. It divides work into fixed-length iterations called sprints. Teams work in cross-functional roles to deliver small increments of a project, and they meet regularly to review progress and adjust plans.
@@ -45,4 +46,20 @@ Frequent meetings and visible progress tracking promote transparency and alignme
 Scrum requires full commitment from all team members, including regular participation in ceremonies and adherence to Scrum practices. If some members don't engage fully, it can lead to problems.
 
 Teams unfamiliar with Scrum may struggle with the structure, ceremonies, and roles, especially during the initial adoption phase.
+
 ![Scrum](https://www.pm-partners.com.au/wp-content/uploads/2021/06/blog-scrum-process-opt.jpg)
+
+
+Kanban is a visual project management method that helps teams improve workflow efficiency by managing work in progress. It uses boards with columns to represent different stages of a project (To Do, In Progress, Done). Work items are represented by cards, and they move across the board as they progress.
+
+**Pros:**
+Provides a clear and simple visual representation of the workflow, making it easier to track progress.
+
+Unlike other methodologies, Kanban doesn’t require a complete overhaul of the process and can be adapted to existing workflows.
+
+**Cons:**
+Kanban doesn't have prescribed roles or a structured timeline, which might lead to a lack of direction or accountability.
+
+If the board gets too cluttered with tasks, it may become difficult to prioritize and focus on the most critical items.
+
+![Kanban](https://upload.wikimedia.org/wikipedia/commons/b/b4/Abstract_Kanban_Board.svg)
