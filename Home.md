@@ -48,14 +48,14 @@ The Agile development model is an iterative and flexible approach where the prod
 Scrum is an agile framework for managing and completing complex projects. It divides work into fixed-length iterations called sprints. Teams work in cross-functional roles to deliver small increments of a project, and they meet regularly to review progress and adjust plans.
 
 **Pros:**
-Scrum provides well-defined roles and ceremonies, which helps organize the team and project flow.
+1. Scrum provides well-defined roles and ceremonies, which helps organize the team and project flow.
 
-Frequent meetings and visible progress tracking promote transparency and alignment across the team.
+2. Frequent meetings and visible progress tracking promote transparency and alignment across the team.
 
 **Cons:**
-Scrum requires full commitment from all team members, including regular participation in ceremonies and adherence to Scrum practices. If some members don't engage fully, it can lead to problems.
+1. Scrum requires full commitment from all team members, including regular participation in ceremonies and adherence to Scrum practices. If some members don't engage fully, it can lead to problems.
 
-Teams unfamiliar with Scrum may struggle with the structure, ceremonies, and roles, especially during the initial adoption phase.
+2. Teams unfamiliar with Scrum may struggle with the structure, ceremonies, and roles, especially during the initial adoption phase.
 
 ![Scrum](https://www.pm-partners.com.au/wp-content/uploads/2021/06/blog-scrum-process-opt.jpg)
 
@@ -65,13 +65,24 @@ Teams unfamiliar with Scrum may struggle with the structure, ceremonies, and rol
 Kanban is a visual project management method that helps teams improve workflow efficiency by managing work in progress. It uses boards with columns to represent different stages of a project (To Do, In Progress, Done). Work items are represented by cards, and they move across the board as they progress.
 
 **Pros:**
-Provides a clear and simple visual representation of the workflow, making it easier to track progress.
+1. Provides a clear and simple visual representation of the workflow, making it easier to track progress.
 
-Unlike other methodologies, Kanban doesn’t require a complete overhaul of the process and can be adapted to existing workflows.
+2. Unlike other methodologies, Kanban doesn’t require a complete overhaul of the process and can be adapted to existing workflows.
 
 **Cons:**
-Kanban doesn't have prescribed roles or a structured timeline, which might lead to a lack of direction or accountability.
+1. Kanban doesn't have prescribed roles or a structured timeline, which might lead to a lack of direction or accountability.
 
-If the board gets too cluttered with tasks, it may become difficult to prioritize and focus on the most critical items.
+2. If the board gets too cluttered with tasks, it may become difficult to prioritize and focus on the most critical items.
 
 ![Kanban](https://upload.wikimedia.org/wikipedia/commons/b/b4/Abstract_Kanban_Board.svg)
+
+
+### DoD
+
+The Definition of Done (DoD) is a shared understanding within a team of what it means for a task, user story, or feature to be considered "complete." It sets the criteria that must be met for work to be considered finished, ensuring consistency, quality, and clarity across the team.
+
+**Key points:**
+1. DoD ensures that everyone on the team has a clear understanding of when work is truly complete, helping avoid misunderstandings or incomplete work.
+2. It typically includes requirements for code reviews, testing (unit, integration, or user acceptance testing), documentation, and deployment readiness.
+
+![DoD](https://cdn-images-1.medium.com/max/1000/1*INeYhTOHS6lk_7HLN0aJdw.png)
