@@ -101,3 +101,20 @@ Extreme Programming (XP) is an Agile software development methodology that empha
 2. New teams may struggle with XP’s practices, especially TDD and continuous integration, which require strong discipline and familiarity with the tools.
 
 ![XP](https://media.geeksforgeeks.org/wp-content/uploads/20240528175724/Life-Cycle-of-Extreme-Programming-(XP).webp)
+
+
+### Lean approach
+
+The Lean Approach, often referred to simply as "Lean," is a business methodology aimed at improving efficiency by reducing waste, optimizing processes, and delivering value to customers. It originated from the Toyota Production System (TPS) and has since been adopted by many industries beyond manufacturing, including services and software development.
+
+At its core, Lean focuses on creating value through the continuous elimination of waste (non-value-added activities). This is achieved by focusing on key principles such as value stream mapping, continuous improvement, respect for people, and just-in-time production.
+
+**Pros:**
+1. Increased Efficiency: By eliminating waste and focusing on streamlined processes, Lean helps organizations run more efficiently, leading to cost savings and better use of resources.
+2. Improved Quality: Lean encourages a culture of continuous improvement, where processes are regularly reviewed and refined, leading to higher-quality products or services.
+
+**Cons:**
+1. Resistance to Change: Implementing Lean can be met with resistance from employees and management, especially in organizations with a strong existing culture or where change is difficult.
+2. Over-focus on Efficiency: In some cases, a strong emphasis on efficiency and waste reduction might overlook the long-term strategic goals or the need for innovation and creativity.
+
+![Lean](https://www.teamly.com/blog/wp-content/uploads/2022/02/The-Five-Principles-of-Lean.png)
