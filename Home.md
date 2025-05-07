@@ -135,3 +135,18 @@ DSDM is based on several key principles, including active user involvement, freq
 2. Requires Skilled and Experienced Teams: To implement DSDM successfully, teams must be highly skilled in Agile practices and familiar with the specific tools and techniques involved. This may require additional training or expertise.
 
 ![DSDM](https://upload.wikimedia.org/wikipedia/commons/c/c3/DSDM_Atern_Project_Phases.png)
+
+
+### User story mapping
+
+User Story Mapping is a visual technique used in Agile to organize user stories based on the user journey. It helps teams understand how users interact with the product and prioritize features effectively. Stories are arranged horizontally as steps in the user workflow and vertically by priority.
+
+**Pros:**
+1.Big picture view: Helps teams see the whole product experience from the user's perspective.
+2. Improves prioritization: Clearly shows what is essential for the MVP (Minimum Viable Product).
+
+**Cons:**
+1. Time-consuming: Creating and maintaining the map can take significant effort.
+2. Can get complex: Large projects may result in cluttered or overwhelming maps.
+
+![User story](https://www.netsolutions.com/wp-content/uploads/2024/12/Agile-User-Stories-Best-Practices.webp)
