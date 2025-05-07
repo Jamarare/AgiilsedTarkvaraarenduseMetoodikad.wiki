@@ -142,7 +142,7 @@ DSDM is based on several key principles, including active user involvement, freq
 User Story Mapping is a visual technique used in Agile to organize user stories based on the user journey. It helps teams understand how users interact with the product and prioritize features effectively. Stories are arranged horizontally as steps in the user workflow and vertically by priority.
 
 **Pros:**
-1.Big picture view: Helps teams see the whole product experience from the user's perspective.
+1. Big picture view: Helps teams see the whole product experience from the user's perspective.
 2. Improves prioritization: Clearly shows what is essential for the MVP (Minimum Viable Product).
 
 **Cons:**
