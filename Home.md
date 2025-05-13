@@ -157,6 +157,7 @@ User Story Mapping is a visual technique used in Agile to organize user stories 
 Feature-Driven Development (FDD) is an iterative and incremental software development methodology that focuses on building and delivering features. A feature in FDD is a small, client-valued function expressed in the form “action, result, object” (e.g., “calculate the total invoice amount”). FDD is particularly suitable for larger teams and complex systems.6
 
 [Sisselogimis funktsioon codesandbox](https://codesandbox.io/p/devbox/4f8zyn)
+[Miro](https://miro.com/app/board/uXjVI2Evipc=/?share_link_id=844474914795)
 
 **Pros:**
 1. Feature-oriented: Focuses on real, client-valued functionality, which keeps development aligned with business needs.
