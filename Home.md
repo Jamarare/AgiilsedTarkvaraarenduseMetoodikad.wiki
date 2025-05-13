@@ -150,3 +150,18 @@ User Story Mapping is a visual technique used in Agile to organize user stories 
 2. Can get complex: Large projects may result in cluttered or overwhelming maps.
 
 ![User story](https://www.netsolutions.com/wp-content/uploads/2024/12/Agile-User-Stories-Best-Practices.webp)
+
+
+### FDD
+
+Feature-Driven Development (FDD) is an iterative and incremental software development methodology that focuses on building and delivering features. A feature in FDD is a small, client-valued function expressed in the form “action, result, object” (e.g., “calculate the total invoice amount”). FDD is particularly suitable for larger teams and complex systems.
+
+**Pros:**
+1. Feature-oriented: Focuses on real, client-valued functionality, which keeps development aligned with business needs.
+2. Scalable: Well-suited for large and complex projects, especially with large teams.
+
+**Cons:**
+1. Not ideal for small teams: The process might be too heavy or formal for small-scale projects.
+2. Less flexibility: Compared to other Agile methodologies like Scrum, FDD is less adaptive to changes mid-iteration.
+
+![FDD](https://i0.wp.com/newline.tech/wp-content/uploads/2018/02/Illustration_for_nlt_blog_modeling-compressor.webp?resize=767%2C407&quality=80&ssl=1)
