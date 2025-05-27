@@ -145,6 +145,8 @@ Often used in organizations adopting Agile at scale or in regulated industries w
 1. High Dependency on Stakeholder Availability: DSDM relies heavily on active and continuous engagement from stakeholders and users. If they are not available or committed, it can hinder progress and quality.
 2. Requires Skilled and Experienced Teams: To implement DSDM successfully, teams must be highly skilled in Agile practices and familiar with the specific tools and techniques involved. This may require additional training or expertise.
 
+**[DSDM praktiline ülesanne](https://github.com/Jamarare/AgiilsedTarkvaraarenduseMetoodikad/tree/main/DSDM%20praktika)**
+
 ![DSDM](https://upload.wikimedia.org/wikipedia/commons/c/c3/DSDM_Atern_Project_Phases.png)
 
 
