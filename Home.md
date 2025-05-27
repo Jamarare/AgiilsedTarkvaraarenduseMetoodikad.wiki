@@ -214,4 +214,5 @@ Often used in software development, but adaptable to other types of projects nee
 **Cons:**
 1. Less prescriptive: Can be confusing for teams used to more structured methods.
 2. Depends heavily on team maturity: Needs skilled, communicative team members.
+
 ![Crystal](https://media.licdn.com/dms/image/v2/D5612AQHLGaUonBWXeQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1707263643193?e=2147483647&v=beta&t=e36ey0fTE3ylUiEMhHCmMdheIT-0sR0yXtmxQj6RatQ)
