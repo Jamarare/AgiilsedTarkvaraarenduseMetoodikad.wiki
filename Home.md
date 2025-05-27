@@ -249,17 +249,12 @@ Early iterations focus on core features; later ones add polish and fixes.
 
 Feedback via daily team calls and weekly client meetings.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Role | Tasks | Crystal support | Notes
--- | -- | -- | --
-Project Manager | Plan, coordinate, client communication | Personal safety, client involvement | Needs strong organization
-Designer | UI/UX | Osmotic communication | Close collaboration with devs
-Developer | Coding, testing | Iterative delivery | Open to feedback
-Tester | QA, bug reports | Frequent delivery | Coordinates testing
-Intern | Documentation, testing | Continuous learning | Needs mentoring
+**6. Roles and tasks**
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Role            | Tasks                             | Crystal Support           | Notes                    |
+|-----------------|---------------------------------|--------------------------|--------------------------|
+| Project Manager | Plan, coordinate, client communication | Personal safety, client involvement | Needs strong organization |
+| Designer        | UI/UX design                    | Osmotic communication    | Close collaboration with devs |
+| Developer       | Coding, testing                 | Iterative delivery       | Open to feedback         |
+| Tester          | QA, bug reports                | Frequent delivery        | Coordinates testing      |
+| Intern          | Documentation, testing         | Continuous learning      | Needs mentoring          |
