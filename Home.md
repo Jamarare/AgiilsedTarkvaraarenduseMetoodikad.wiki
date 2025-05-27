@@ -258,3 +258,14 @@ Feedback via daily team calls and weekly client meetings.
 | Developer       | Coding, testing                 | Iterative delivery       | Open to feedback         |
 | Tester          | QA, bug reports                | Frequent delivery        | Coordinates testing      |
 | Intern          | Documentation, testing         | Continuous learning      | Needs mentoring          |
+
+
+**7. Crystal principles**
+
+| Principle           | How it appears                     |
+|---------------------|----------------------------------|
+| Frequent delivery   | MVP demos every 2 weeks           |
+| Personal safety     | Open talks, retrospectives        |
+| Osmotic communication | Daily video stand-ups           |
+| Iterative development | 2-week sprints with feedback    |
+| Continuous learning | Mentorship, training for interns  |
