@@ -181,4 +181,37 @@ Feature-Driven Development (FDD) is an iterative and incremental software develo
 ![FDD](https://i0.wp.com/newline.tech/wp-content/uploads/2018/02/Illustration_for_nlt_blog_modeling-compressor.webp?resize=767%2C407&quality=80&ssl=1)
 
 
+### Crystal Method
 
+**What is the Crystal Method?**
+The Crystal method is an Agile software development approach created by Alistair Cockburn. It focuses on the people involved in the project and their interactions rather than rigid processes and tools. Crystal recognizes that every project is unique, so it offers a family of methods (like Crystal Clear, Crystal Yellow, Crystal Orange) tailored to different team sizes and project criticality.
+
+Key ideas of Crystal:
+
+Emphasizes communication, collaboration, and frequent delivery
+
+Values people and interactions over processes
+
+Adjusts practices based on project size, complexity, and criticality
+
+Encourages reflective improvement and adapts dynamically
+
+**Where is the Crystal Method Used?**
+Projects where team communication and cooperation are crucial
+
+Teams that want a lightweight, adaptable Agile approach
+
+Projects of varying sizes, from small teams (Crystal Clear) to larger projects (Crystal Orange)
+
+Environments where people skills and teamwork are prioritized over heavy documentation
+
+Often used in software development, but adaptable to other types of projects needing agility and flexibility
+
+**Pros:**
+1. Highly adaptable: Tailors to team size, project criticality, and complexity.
+2. People-focused: Encourages strong communication and teamwork.
+
+**Cons:**
+1. Less prescriptive: Can be confusing for teams used to more structured methods.
+2. Depends heavily on team maturity: Needs skilled, communicative team members.
+![Crystal](https://media.licdn.com/dms/image/v2/D5612AQHLGaUonBWXeQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1707263643193?e=2147483647&v=beta&t=e36ey0fTE3ylUiEMhHCmMdheIT-0sR0yXtmxQj6RatQ)
