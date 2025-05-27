@@ -168,3 +168,39 @@ Feature-Driven Development (FDD) is an iterative and incremental software develo
 2. Less flexibility: Compared to other Agile methodologies like Scrum, FDD is less adaptive to changes mid-iteration.
 
 ![FDD](https://i0.wp.com/newline.tech/wp-content/uploads/2018/02/Illustration_for_nlt_blog_modeling-compressor.webp?resize=767%2C407&quality=80&ssl=1)
+
+
+### DSDM
+
+**What is DSDM?**
+DSDM stands for Dynamic Systems Development Method. It is an Agile project delivery framework primarily used for software development. DSDM emphasizes:
+
+Iterative and incremental development
+
+Active user involvement
+
+Frequent delivery of products
+
+Flexibility to changing requirements even late in the development process
+
+DSDM was one of the first Agile methodologies and helps teams deliver business value quickly and efficiently while maintaining high quality.
+
+**Where is DSDM Used?**
+Primarily in software development projects
+
+Projects where requirements are expected to evolve or change
+
+Situations requiring strong collaboration between developers and business users
+
+Projects needing fast delivery with a focus on business priorities
+
+Often used in organizations adopting Agile at scale or in regulated industries where governance is important
+
+**Pros:**
+1. Flexible to change: Welcomes requirement changes at any stage.
+2. Focus on business value: Ensures the most critical features are delivered first.
+
+**Cons:**
+1. Requires commitment: Needs active user involvement throughout the project, which can be challenging.
+2. Can be resource intensive: Frequent meetings and reviews may consume time and effort.
+![DSDM](https://upload.wikimedia.org/wikipedia/commons/c/c3/DSDM_Atern_Project_Phases.png)
