@@ -122,32 +122,82 @@ At its core, Lean focuses on creating value through the continuous elimination o
 
 ### DSDM
 
-DSDM is an Agile project management and delivery framework that emphasizes the importance of delivering business solutions on time and within budget. It was originally created in the 1990s for software development but has since been adapted for various types of projects.
+Etapp 1: Eelprojekt (Pre-Project)
+Projekti eesmärk: Luua lihtne veebipõhine treeningpäevik, kuhu kasutaja saab lisada ja vaadata oma treeninguid.
 
-DSDM is based on several key principles, including active user involvement, frequent delivery of products, and a focus on collaboration among stakeholders. The method operates within the constraints of time, cost, and quality, aiming for "fit for purpose" solutions. DSDM promotes flexibility, iterative development, and continuous improvement.
+Äriväärtus: Päevik aitab kasutajal jälgida oma treeningharjumusi, parandada distsipliini ning saavutada seatud eesmärke.
 
-**Where is DSDM Used?**
-Primarily in software development projects
+Etapp 2: Alus (Foundations)
+Nõuded:
 
-Projects where requirements are expected to evolve or change
+Luua veebileht, kus saab sisestada treeningpäevi ja näha olemasolevat nimekirja.
 
-Situations requiring strong collaboration between developers and business users
+Kasutada HTML, CSS ja JavaScript.
 
-Projects needing fast delivery with a focus on business priorities
+Piirangud:
 
-Often used in organizations adopting Agile at scale or in regulated industries where governance is important
+Piiratud aeg (praktikaprojekt).
 
-**Pros:**
-1. Strong Stakeholder Involvement: DSDM emphasizes close collaboration with users and stakeholders throughout the project, ensuring that their needs are continuously met, and expectations are managed effectively.
-2. Frequent Delivery of Value: The framework encourages delivering working software (or products) in small, iterative cycles, enabling the team to demonstrate progress regularly and receive feedback for improvements.
+Üksik arendaja.
 
-**Cons:**
-1. High Dependency on Stakeholder Availability: DSDM relies heavily on active and continuous engagement from stakeholders and users. If they are not available or committed, it can hinder progress and quality.
-2. Requires Skilled and Experienced Teams: To implement DSDM successfully, teams must be highly skilled in Agile practices and familiar with the specific tools and techniques involved. This may require additional training or expertise.
+Ei kasuta andmebaasi – andmed salvestatakse käsitsi või staatiliselt.
 
-**[DSDM praktiline ülesanne](https://github.com/Jamarare/AgiilsedTarkvaraarenduseMetoodikad/tree/main/DSDM%20praktika)**
+MoSCoW meetod:
 
-![DSDM](https://upload.wikimedia.org/wikipedia/commons/c/c3/DSDM_Atern_Project_Phases.png)
+Must have:
+
+Võimalus lisada treeningkirjeldus (kuupäev, tegevus, kestus).
+
+Treeningute kuvamine loeteluna.
+
+Should have:
+
+Disain, mis eristab erinevaid päevi visuaalselt.
+
+Kerge navigatsioon ja selge struktuur.
+
+Could have:
+
+Treeningu tüüpide värvikoodid või ikoonid.
+
+Motivatsioonitsitaat või edusammude graafik (staatiline).
+
+Won’t have:
+
+Andmebaasiühendus või kasutaja autentimine.
+
+Reaalajas salvestamine või statistika arvutamine.
+
+Etapp 3: Iteratiivne Arendus (Evolutionary Development)
+Ajakastid (Timeboxing):
+
+Iteratsioon 1:
+
+Lehe struktuuri loomine HTML-iga.
+
+Esialgne sisestusvorm ja treeningute nimekiri.
+
+Iteratsioon 2:
+
+Kujunduse (CSS) ja navigeerimise lisamine.
+
+Nähtavuse ja kasutusmugavuse parandamine.
+
+Iteratsioon 3:
+
+Täiendused – näiteks ikoonide lisamine, visuaalsed efektid.
+
+Tagasiside kogumine õpetajalt ja muudatuste tegemine.
+
+Tegevused:
+
+Arendati ja testiti funktsionaalsus iteratsioonide kaupa.
+
+Pärast iga sammu koguti tagasisidet ja tehti parandused.
+
+Etapp 4: Käivitamine (Deployment)
+Lõplik prototüüp: Treeningpäeviku veebileht koos lisamisvormi ja treeningute nimekirjaga. Failid avaldatud GitHubis:
+[DSDM praktika GitHubis](https://github.com/Jamarare/AgiilsedTarkvaraarenduseMetoodikad/tree/main/DSDM%20praktika)
 
 
 ### User story mapping
