@@ -64,4 +64,4 @@
 ### **Etapp 4: Käivitamine (Deployment)**
 
 - **Prototüüp:**  
-  [GitHubi repositoorium](https://github.com/Jamarare/AgiilsedTarkvaraarenduseMetoodikad/tree/main/DSDM%20praktika)
+  [GitHub repo](https://github.com/Jamarare/AgiilsedTarkvaraarenduseMetoodikad/tree/main/DSDM%20praktika)
