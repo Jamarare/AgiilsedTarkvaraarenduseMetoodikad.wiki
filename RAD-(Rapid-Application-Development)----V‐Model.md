@@ -27,17 +27,9 @@
 Selle õpilasinfosüsteemi projekti puhul eelistan kasutada **RAD (Rapid Application Development)** metoodikat, kuna see võimaldab kiiret arendust ja kohest kasutajate tagasisidet. Kuna süsteem ei ole elutähtis ega kriitilise turvalisusega, on sobiv alustada lihtsa prototüübiga, mida saab iteratiivselt täiustada õpetajate ja õpilaste vajaduste põhjal. RAD toetab aktiivset suhtlust lõppkasutajatega, mis aitab tagada, et süsteem vastab pärisvajadustele. Samas plaanin kombineerida **V-Model** metoodikast struktureeritud testimise faasid, et süsteemi lõppversioon oleks töökindel. Seega loob kombineeritud lähenemine paindliku, aga kontrollitud arendusprotsessi, mis sobib hästi haridusasutuse sisekasutuseks mõeldud infosüsteemile.
 
 
+## Protsessikaart
+![Uploading Protsessikaart.png…]()
 
-## Kombineeritud arendusprotsess
-
-1. **Nõuete kogumine** (V-Model)
-2. **Prototüüpimine** (RAD)
-3. **Kasutaja tagasiside** (RAD)
-4. **Iteratiivne täiustamine** (RAD)
-5. **Tehniline disain ja arhitektuur** (V-Model)
-6. **Üksuse testid** (V-Model)
-7. **Süsteemi testid** (V-Model)
-8. **Lõppversioon ja kasutuselevõtt**
 
 
 ## Õppematerjalide tabel
