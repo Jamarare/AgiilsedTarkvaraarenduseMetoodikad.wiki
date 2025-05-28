@@ -9,6 +9,9 @@
 ## RAD-protsessi visualiseerimine
 ![RAD-protsessi visualiseerimine](https://github.com/user-attachments/assets/19c25a44-d3cc-4665-b675-60e99779c846)
 
+## V-Model visualiseerimine
+![V-Model visualiseerimine](https://github.com/user-attachments/assets/15cb71f2-58a3-4560-8760-5a9ec48a945f)
+
 
 ## RAD vs V-Model võrdlus
 
@@ -28,7 +31,7 @@ Selle õpilasinfosüsteemi projekti puhul eelistan kasutada **RAD (Rapid Applica
 
 
 ## Protsessikaart
-![Uploading Protsessikaart.png…]()
+![Protsessikaart](https://github.com/user-attachments/assets/61182184-cc26-4ff6-827c-288b0dbc2a53)
 
 
 
