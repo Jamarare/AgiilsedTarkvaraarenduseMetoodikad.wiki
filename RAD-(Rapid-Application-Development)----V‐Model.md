@@ -7,8 +7,7 @@
 
 
 ## RAD-protsessi visualiseerimine
-![RAD-protsessi visualiseerimine](https://github.com/user-attachments/assets/6c79c3b9-caee-46d8-ba61-732017922de6)
-
+![RAD-protsessi visualiseerimine](https://github.com/user-attachments/assets/19c25a44-d3cc-4665-b675-60e99779c846)
 
 
 ## RAD vs V-Model võrdlus
