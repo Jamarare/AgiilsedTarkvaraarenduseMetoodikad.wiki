@@ -41,5 +41,5 @@
 | **Metoodika** | **Allika pealkiri**                                      | **Link**                                                                 | **Valiku põhjendus**                           | **Õpitav sisu**                                       |
 |---------------|-----------------------------------------------------------|-------------------------------------------------------------------------|------------------------------------------------|--------------------------------------------------------|
 | **RAD**       | Rapid Application Development (RAD) Explained – YouTube   | https://www.youtube.com/watch?v=MvyVR5soJjI                                            | Visuaalne ja lühike ülevaade                   | RAD-i etapid, prototüübi roll, eelised                |
-| **V-Model**   | V-Model in Software Engineering – GeeksForGeeks           | https://www.geeksforgeeks.org/v-model-software-development-life-cycle/ | Süsteemne ja põhjalik kirjeldus                | V-Modeli põhimõtted, testimisfaasid ja seosed disainiga|
+| **V-Model**   | V-Model in Software Engineering – GeeksForGeeks           | https://www.geeksforgeeks.org/software-engineering-sdlc-v-model/ | Süsteemne ja põhjalik kirjeldus                | V-Modeli põhimõtted, testimisfaasid ja seosed disainiga|
 
