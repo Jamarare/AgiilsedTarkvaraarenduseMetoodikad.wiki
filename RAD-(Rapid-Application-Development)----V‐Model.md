@@ -20,3 +20,26 @@
 | **Sobivus kiirele MVP-le**| Väga sobiv                                           | Vähem sobiv                                    |
 | **Riskitase**             | Keskmine – kiire arendus, vähem testimist           | Madal – põhjalik planeerimine ja testimine     |
 | **Klientide kaasamine**   | Aktiivne kaasamine prototüüpide ja tagasiside kaudu | Vähem kaasamist, kindel nõuete faas            |
+
+
+
+
+## Kombineeritud arendusprotsess
+
+1. **Nõuete kogumine** (V-Model)
+2. **Prototüüpimine** (RAD)
+3. **Kasutaja tagasiside** (RAD)
+4. **Iteratiivne täiustamine** (RAD)
+5. **Tehniline disain ja arhitektuur** (V-Model)
+6. **Üksuse testid** (V-Model)
+7. **Süsteemi testid** (V-Model)
+8. **Lõppversioon ja kasutuselevõtt**
+
+
+## Õppematerjalide tabel
+
+| **Metoodika** | **Allika pealkiri**                                      | **Link**                                                                 | **Valiku põhjendus**                           | **Õpitav sisu**                                       |
+|---------------|-----------------------------------------------------------|-------------------------------------------------------------------------|------------------------------------------------|--------------------------------------------------------|
+| **RAD**       | Rapid Application Development (RAD) Explained – YouTube   | https://youtu.be/xXM2Q96cMZA                                            | Visuaalne ja lühike ülevaade                   | RAD-i etapid, prototüübi roll, eelised                |
+| **V-Model**   | V-Model in Software Engineering – GeeksForGeeks           | https://www.geeksforgeeks.org/v-model-software-development-life-cycle/ | Süsteemne ja põhjalik kirjeldus                | V-Modeli põhimõtted, testimisfaasid ja seosed disainiga|
+
