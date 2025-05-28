@@ -63,6 +63,5 @@
 
 ### **Etapp 4: Käivitamine (Deployment)**
 
-- **Lõplik prototüüp:**  
-  Veebileht treeningute sisestamiseks ja kuvamiseks. Avaldatud GitHubis:  
-  👉 [GitHubi repositoorium](https://github.com/Jamarare/AgiilsedTarkvaraarenduseMetoodikad/tree/main/DSDM%20praktika)
+- **Prototüüp:**  
+  [GitHubi repositoorium](https://github.com/Jamarare/AgiilsedTarkvaraarenduseMetoodikad/tree/main/DSDM%20praktika)
